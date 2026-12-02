@@ -1,0 +1,17 @@
+source_column,cleaned_name,working_definition,unit,question_for_PMC,missing_%,observed_values,reliability
+Zone Name,zone_name,PMC administrative zone (ward office name),text,Private rows hold a zone number here and a zone name in Ward Name: which layout is correct?,4.3,18 distinct,Not scored
+Ward Name,ward,Locality or ward of the facility,text,Is this the electoral ward or the locality?,0.3,80 distinct,Not scored
+Zone No.,zone_no,PMC zone number,1 to 5,38 public sites have no zone: can these be assigned?,6.1,1 to 5,Not scored
+Ward No.,ward_no,Ward number,number,Column is 100% empty: was it ever collected?,100.0,all empty,Not scored
+Facility Name,facility,Registered facility name,text,29 repeated names: separate branches or duplicates?,0.0,708 distinct,Not scored
+Type  (Hospital / Nursing Home / Lab),type_raw,"Facility type, free text (43 spellings)",text,Is there a standard type list behind these labels?,0.0,43 distinct,Not scored
+Class : (Public / Private),class_raw,Ownership,Public / Private,Are trust and charitable hospitals counted as private?,0.0,2 distinct,Not scored
+Pharmacy Available : Yes/No,pharmacy,On-site pharmacy,Yes / No / N.A.,Does N.A. mean 'no' or 'not reported'?,0.0,3 distinct,Not scored
+Number of Beds in Emergency Wards,emergency_beds,Emergency ward beds,beds,Private values change only 7 times in file order and public values are all 0: were these filled in?,0.0,0 to 5,Private: Filled in long blocks | Public: Same value for every facility
+Number of Beds in facility type,beds,Total sanctioned or available beds,beds,Sanctioned beds or beds actually in use?,0.0,0 to 831,Private: Varies by facility | Public: Varies by facility
+Number of Doctors / Physicians,doctors,Doctors on staff,people,Every private facility reports 2: were private staff counts collected?,0.0,1 to 10,Private: Same value for every facility | Public: Varies by facility
+Number of Nurses,nurses,Nurses on staff,people,Every private facility reports 2: same question.,0.0,0 to 64,Private: Same value for every facility | Public: Varies by facility
+Number of Midwives Professional,midwives,Midwives on staff,people,Every private facility reports 3: same question.,0.0,0 to 23,Private: Same value for every facility | Public: Varies by facility
+Average Monthly Patient Footfall,footfall,Average monthly patient visits (inpatient + outpatient),visits per month,"Every private facility reports 2,550: is this an imputed average? Over which months?",0.0,50 to 18000,Private: Same value for every facility | Public: Varies by facility
+Ambulance Service Available,has_ambulance,Ambulance service offered,Yes / No / N.A.,623 rows say No or N.A. but list an ambulance: which field is right?,0.0,4 distinct,Not scored
+Count of Ambulance,ambulances,Number of ambulances,vehicles,"Owned, contracted, or both?",0.0,0 to 4,Private: Same value for every facility | Public: Varies by facility
